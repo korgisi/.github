@@ -11,7 +11,7 @@ Self-hosted, single-user personal AI agent with native mobile clients. Bring you
 | [**`korgisi/korgi`**](https://github.com/korgisi/korgi) | Self-hosted Python server, Docker Compose stack, and deployment templates |
 | [**`korgisi/push-relay`**](https://github.com/korgisi/push-relay) | Stateless APNs push relay (`push.korgi.si`) — no database, no payload logging |
 | [**`korgisi/website`**](https://github.com/korgisi/website) | Marketing site, legal pages, and iOS universal links (`korgi.si`) |
-| [`korgisi/korgi-ios`](https://github.com/korgisi/korgi-ios) | Native iOS app |
+| [**`korgisi/korgi-ios`**](https://github.com/korgisi/korgi-ios) | Native iOS app |
 
 ## Quick Start
 
