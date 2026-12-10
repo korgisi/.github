@@ -28,4 +28,4 @@ docker compose up -d
 ## Security & Support
 
 - Found a security vulnerability? Please report it privately — see our [Security Policy](https://github.com/korgisi/.github/blob/main/SECURITY.md).
-- Need help or have questions? Open an issue on the relevant repository or email [hello@korgi.si](mailto:hello@korgi.si).
+- Need help or have questions? Open an issue on the relevant repository or email [sup@korgi.si](mailto:sup@korgi.si).

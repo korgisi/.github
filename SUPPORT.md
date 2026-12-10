@@ -8,4 +8,4 @@ Need help deploying or using Korgi?
   - Push relay (`push.korgi.si`) issues → [`korgisi/push-relay/issues`](https://github.com/korgisi/push-relay/issues)
   - Website / docs issues → [`korgisi/website/issues`](https://github.com/korgisi/website/issues)
 - **Security vulnerabilities:** do not open a public issue — see [`SECURITY.md`](SECURITY.md).
-- **Direct contact:** email [hello@korgi.si](mailto:hello@korgi.si).
+- **Direct contact:** email [sup@korgi.si](mailto:sup@korgi.si).

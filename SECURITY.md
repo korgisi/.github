@@ -7,7 +7,7 @@ Please **do not** open a public GitHub issue for security vulnerabilities.
 Instead, report vulnerabilities through one of these private channels:
 
 1. **GitHub Security Advisories (preferred):** open a private report from the **Security → Advisories → Report a vulnerability** tab on the affected repository (`korgisi/korgi`, `korgisi/push-relay`, or `korgisi/website`).
-2. **Email:** send details to **[hello@korgi.si](mailto:hello@korgi.si)** with `[SECURITY]` in the subject line.
+2. **Email:** send details to **[sup@korgi.si](mailto:sup@korgi.si)** with `[SECURITY]` in the subject line.
 
 Please include:
 - Which repository and version/commit or Docker image tag is affected
